@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Guess The Number</h1>
+        
+        <div id="difficulty">
+            <p>Vyber obtížnost:</p>
+            <button onclick="startGame(10)">1-10</button>
+            <button onclick="startGame(100)">1-100</button>
+            <button onclick="startGame(1000)">1-1000</button>
+        </div>
+
+        <div id="game" style="display: none;">
+            <p id="range"></p>
+            <form id="form">
+                <input type="text" id="input" placeholder="Zadej číslo">
+                <button type="submit">Hádat</button>
+            </form>
+            <p id="message"></p>
+            <p id="attempts"></p>
+            <button id="restart" style="display: none;" onclick="resetGame()">Zkusit znovu</button>
+        </div>
+
+        <div id="history">
+            <h2>Historie her</h2>
+            <div id="list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
